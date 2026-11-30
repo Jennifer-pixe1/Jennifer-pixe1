@@ -1,18 +1,18 @@
 <p align="center">
-  <img src="banner.png" alt="BitJen" width="1280" />
+  <img src="banner.png" alt="Jen" width="1280" />
 </p>
 
-### hey, i'm Jen
+### hey, i'm Jen 🌸
 
-I post as BitJen on X. Short videos and notes about bitcoin, markets, and the history behind the numbers.
+crypto, AI and web3. i break down the news in simple words and share what i learn along the way.
 
 **X:** [x.com/aixnul](https://x.com/aixnul)
 
-## what I make
+## what you'll find here
 
-- bitcoin history, told in plain language
-- charts and little explainers
-- things I wish someone had shown me earlier
+- crypto and AI news, explained simple
+- charts, memes and small explainers
+- notes from building with AI tools
 
 ## support
 
